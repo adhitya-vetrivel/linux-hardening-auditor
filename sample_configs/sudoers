@@ -1,0 +1,4 @@
+# Sample Sudoers file (INSECURE - for demo purposes)
+root ALL=(ALL:ALL) ALL
+admin ALL=(ALL:ALL) ALL
+deploy ALL=(ALL) NOPASSWD: ALL

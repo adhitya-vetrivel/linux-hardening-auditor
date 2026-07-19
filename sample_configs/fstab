@@ -1,0 +1,5 @@
+# /etc/fstab (INSECURE - for demo purposes)
+/dev/sda1 / ext4 defaults 0 1
+/dev/sda2 /tmp ext4 defaults 0 2
+/dev/sda3 /home ext4 defaults 0 2
+tmpfs /dev/shm tmpfs defaults 0 0

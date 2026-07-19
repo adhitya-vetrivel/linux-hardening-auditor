@@ -1,0 +1,6 @@
+# /etc/login.defs (INSECURE - for demo purposes)
+PASS_MAX_DAYS   99999
+PASS_MIN_DAYS   0
+PASS_MIN_LEN    5
+ENCRYPT_METHOD  DES
+UMASK           022
